@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Limpieza en la escuela</title>
+    <style>
+        html{
+            scroll-behavior: smooth;
+        }
+        h1{
+            color: green;
+            text-align: center;
+            font-size: 45px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body{
+
+            background: plum;
+           
+        }
+        nav{
+            padding: 10px;
+            background: orange;
+
+
+        }
+        nav a{
+            color: #1b7005;
+            display: inline-block;
+            padding: 0 15px;
+            font-size: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+        p{
+            text-align: justify;
+            color: red;
+            font-size: 18px;
+            font-family: sans-serif;
+            padding: -1px;
+            font-weight: bold;
+            
+        }
+        .menu{
+            width: 150px;
+            background: orange;
+            border-radius: 8px;
+            padding: 8px;
+        }
+        nav li{
+            display: block;
+            font-size: 15px;
+            padding: 10px 15px;
+            
+
+        }
+         nav ul{
+            list-style: none;
+            
+        }
+        section{ height: 800px; 
+            border-bottom: 2px solid #ccc; 
+            padding-top: 50px;
+        }
+        h2{
+            color: yellowgreen;
+            font-size: 35px;
+            font-family: sans-serif;
+        }
+        img{
+            mask-image: radial-gradient(circle, black, transparent 110%);
+            
+            
+            
+        }
+        .p1{
+            text-align: justify;
+            font-size: 18px;
+            padding: -1px;
+            font-weight: bold;
+             
+        }
+        .marco{
+            padding: 16px;
+            border-radius: 10px;
+            border: 3px solid black;
+        }
+        .btn-transicion{
+            background-color: aqua;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            padding: 15px;
+            border: none;
+            border-radius: 15px;
+            scroll-behavior: smooth;
+        }
+        .btn-transicion:hover{
+            background-color: lightcoral;
+            transform: translateY(-2px);
+            border-radius: 15px;
+            scroll-behavior: smooth;
+        }
+        @media(min-width:601px) and (max-width:900px){
+  .galeria{grid-template-columns:repeat(2,1fr)}
+  button{width:auto}
+}
+@media(min-width:901px){
+  button{width:auto}
+  .galeria{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:600px){
+  nav{flex-direction:column;align-items:stretch}
+  nav a{max-width:none}
+  .galeria{grid-template-columns:1fr 1fr}
+  .galeria img{height:120px}
+}
+.galeria img{
+            width: 350px;
+            height: 300px;
+            display: block;
+
+        }
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2;
+            
+        }
+        .marco1{
+            border: 1px solid black;
+            border-radius: 2px;
+            padding: 15px;
+            height: auto;
+        }
+        .marco2{
+            border: 5px solid black;
+            border-radius: 10px;
+            padding: 15px;
+        }
+        .img1{
+            opacity: 0.7;
+        }
+
+
+    </style>
+</head>
+<body class="marco">
+    <h1>BASURA EN LA ESCUELA</h1>
+<header>
+    <nav class="marco">
+        <a id="inicio">INCIO  |</a>
+        <a href="#basura">¿Qué es la basura?  |</a>
+        <a href="#zonas">Zonas verdes |</a>
+        <a href="#botes">Botes en la escuela  |</a>
+        <a href="#donde">¿A dónde va la basura?</a>
+
+    </nav>
+</header>
+<p >Esta página esta hecha con el objetivo de quelos alumnos de la institución CETIS #128 sean concientes de la basura que se produce diariamente y la cantidad
+    que generamos.
+    
+</p>
+<p>Para esto les brindamos esta página para conocer información sobre la basura y cómo podriamos como alumnos disminuir la gran cantidad de basura que generamos
+    día a día.</p><br><br>
+
+
+
+<section id="basura", style="background: lightskyblue;" class="marco1">
+    <h2 align="center">Basura</h2>
+     <p  style="color: black; ">La basura es el conjunto de materiales o productos que desechamos porque ya no nos sirven o</p>
+        <p  style="color: black; ">perdieron su utilidad. En la vida diaria solemos llamarla así a todo lo que tiramos, aunque muchas cosas pueden aprovecharse si se </p>
+       <p class="p1", style="color: black; ">separan a tiempo.</p><br>
+       <center><img src="b.jpg" width="350" height="300"></center><br>
+       <a href="#inicio">
+        <center><button type="button" class="btn-transicion">VOLVER AL INICIO</button>
+       </a></center>
+       
+       
+
+</section>
+<section id="zonas", style="background: lightgray;" class="marco1 " >
+    <h2 align="center"><b>Zonas verdes</b> </h2>
+    <p class="p1", style="color: black; " >Las zonas verdes en la escuela se encuentran en distintos puntos de la escuela</p>
+    <p class="p1", style="color: black; ">como es el caso del huerto en las oficinas o en la zona enfrente de las oficinas en donde se puede observa </p>
+    <p class="p1", style="color: black; ">Las zonas verdes en la escuela se encuentran en distintos puntos de la escuela
+        has click en el botón para saber:
+    </p>
+    <div class="galeria marco2">
+        <img src="bo.png" width="350" height="300">
+    </div>
+    <br>
+    <a href="#inicio">
+        <center><button type="button" class="btn-transicion">VOLVER AL INICIO</button>
+       </a></center>
+    
+    
+
+</section>
+<section id="botes", style="background: yellow;" class="marco1 ">
+    <h2 align="center"><b>Botes de basura</b></h2>
+    <p class="p1", style="color: black; ">En la escuela hay diferentes puntos donde se encuentran los botes de basura </p>
+    <p class="p1", style="color: black; ">como afuera de la biblioteca, afuera de los baños, en las dos tienditas (en la saludable y normal),</p>
+    <p class="p1", style="color: black; ">entre otros si quiere conocer más da click en el botón de abajo: </p>
+    <div class="galeria marco2">
+        <img src="bo.png" width="350" height="300">
+    </div><br>
+    
+    <a href="#inicio">
+        <center><button type="button" class="btn-transicion">VOLVER AL INICIO</button>
+       </a></center>
+    
+    
+
+</section>
+<section id="donde", style="background: white;" class="marco1">
+    <h2 align="center">¿Dónde se va la basura que tiramos?</h2>
+    <p class="p1", style="color: black; ">La basura que tiramos en México va principalmente a rellenos sanitarios, tiraderos a cielo abierto o 
+        centros de reciclaje y compostaje</p>
+    <p class="p1", style="color: black;">, según cómo se separe y la infraestructura local.</p>
+    <p class="p1", style="color: black; ">Los destinos más comunes son:</p>
+    <p class="p1", style="color: black; ">-Rellenos sanitarios</p>
+    <p class="p1", style="color: black; ">-Plantas de reciclaje y centros de acopio</p>
+    <p class="p1", style="color: black; ">-Compostaje y biodigestión</p>
+    <p class="p1", style="color: black; ">-Drenaje, calles o entornos naturales</p>
+    
+    <h2>VEHÍCULO</h2>
+    <audio controls>
+        <source src="vehiculos.mp3.mp3"><br>
+    </audio>
+    <h2>VIDRIO</h2>
+    <audio controls>
+        <source src="vidrio.mp3.mp3"><br>
+    </audio>
+    <a href="#inicio" >
+        <center><button type="button" class="btn-transicion">VOLVER AL INICIO</button>
+       </a></center>
+    
+    
+
+</section>
+    
+</body>
+</html>
